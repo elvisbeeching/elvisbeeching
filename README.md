@@ -39,6 +39,8 @@ These investigations come from simulated training environments. The write-ups in
 
 | Investigation | What I checked and documented |
 | --- | --- |
+| [Payroll phishing and cloud account compromise](projects/payroll-phishing-case.md) | Correlated a payroll phishing click with proxy, Entra ID, and mailbox audit activity. Scoped exposure and escalated the account compromise to Tier 2. |
+| [Suspicious PowerShell execution](projects/suspicious-powershell-case.md) | Traced Excel launching encoded PowerShell on two Finance workstations, mapped the behavior to T1059.001, and escalated unexplained outbound activity. |
 | [Suspected phishing](projects/phishing-investigation.md) | Correlated firewall and proxy records by connection details and timing. The email appeared later in the timeline, so its connection to the traffic remained unverified. |
 | [PUA detection and quarantine](projects/pua-investigation.md) | Reviewed the Defender AV quarantine evidence, assessed the detection as a low-severity true positive, and documented remediation in ServiceNow. |
 | [Guest sign-in baseline review](projects/guest-signin-case.md) | Compared an Entra ID alert with previous sign-ins from the same IP and device. Assessed the first-time condition as a false positive assuming a UTC rule window, and recommended validating the rule settings. |
