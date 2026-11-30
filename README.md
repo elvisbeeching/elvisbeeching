@@ -35,17 +35,61 @@ I’m pursuing entry-level roles in security operations and network engineering.
 
 ### SOC investigations
 
-These investigations come from simulated training environments. The write-ups include findings and, where available, supporting screenshots.
+These cases come from simulated training environments. Open a case to see the findings and available evidence.
 
-| Investigation | What I checked and documented |
-| --- | --- |
-| [Payroll phishing and cloud account compromise](projects/payroll-phishing-case.md) | Correlated a payroll phishing click with proxy, Entra ID, and mailbox audit activity. Scoped exposure and escalated the account compromise to Tier 2. |
-| [Suspicious PowerShell execution](projects/suspicious-powershell-case.md) | Traced Excel launching encoded PowerShell on two Finance workstations, mapped the behavior to T1059.001, and escalated unexplained outbound activity. |
-| [Suspected phishing](projects/phishing-investigation.md) | Correlated firewall and proxy records by connection details and timing. The email appeared later in the timeline, so its connection to the traffic remained unverified. |
-| [PUA detection and quarantine](projects/pua-investigation.md) | Reviewed the Defender AV quarantine evidence, assessed the detection as a low-severity true positive, and documented remediation in ServiceNow. |
-| [Guest sign-in baseline review](projects/guest-signin-case.md) | Compared an Entra ID alert with previous sign-ins from the same IP and device. Assessed the first-time condition as a false positive assuming a UTC rule window, and recommended validating the rule settings. |
-| [Out-of-window internal port sweep](projects/port-sweep-case.md) | Triaged a reported scan affecting 160 internal hosts. Documented missing evidence and requested senior analyst review in ServiceNow. |
-| [Local file inclusion alert](projects/local-file-inclusion.md) | Reviewed a suspicious web request and used the HTTP response and reported response size to assess whether file disclosure was supported by the available evidence. |
+#### [Payroll phishing and cloud account compromise](projects/payroll-phishing-case.md)
+
+Correlated a payroll phishing click with proxy, Entra ID, and mailbox audit activity. Scoped exposure and escalated the account compromise to Tier 2.
+
+![Simulated payroll phishing alert and URL activity](projects/images/payroll-phishing-alert.webp){: width="420" loading="lazy" }
+
+[Read the case and view supporting screenshots](projects/payroll-phishing-case.md)
+
+#### [Suspicious PowerShell execution](projects/suspicious-powershell-case.md)
+
+Traced Excel launching encoded PowerShell on two Finance workstations, mapped the behavior to T1059.001, and escalated unexplained outbound activity.
+
+![MITRE ATT&CK mapping for the simulated PowerShell case](projects/images/powershell-mitre-mapping.webp){: width="420" loading="lazy" }
+
+[Read the case and view supporting screenshots](projects/suspicious-powershell-case.md)
+
+#### [Suspected phishing](projects/phishing-investigation.md)
+
+Correlated firewall and proxy records by connection details and timing. The email appeared later in the timeline, so its connection to the traffic remained unverified.
+
+![LetsDefend proxy log from the simulated phishing case](projects/images/phishing-proxy.png){: width="420" loading="lazy" }
+
+[Read the case and view supporting screenshots](projects/phishing-investigation.md)
+
+#### [PUA detection and quarantine](projects/pua-investigation.md)
+
+Reviewed the Defender AV quarantine evidence, assessed the detection as a low-severity true positive, and documented remediation in ServiceNow.
+
+![Defender antivirus quarantine alert from the simulated PUA case](projects/images/pua-alert.png){: width="420" loading="lazy" }
+
+[Read the case and view supporting screenshots](projects/pua-investigation.md)
+
+#### [Guest sign-in baseline review](projects/guest-signin-case.md)
+
+Compared an Entra ID alert with previous sign-ins from the same IP and device. Assessed the first-time condition as a false positive assuming a UTC rule window, and recommended validating the rule settings.
+
+![Sign-in records from the simulated guest account case](projects/images/guest-signin-evidence.png){: width="420" loading="lazy" }
+
+[Read the case and view supporting screenshots](projects/guest-signin-case.md)
+
+#### [Out-of-window internal port sweep](projects/port-sweep-case.md)
+
+Triaged a reported scan affecting 160 internal hosts. Documented missing evidence and requested senior analyst review in ServiceNow.
+
+![Firewall and IDS alert from the simulated port sweep case](projects/images/port-sweep-alert.png){: width="420" loading="lazy" }
+
+[Read the case and view supporting screenshots](projects/port-sweep-case.md)
+
+#### [Local file inclusion alert](projects/local-file-inclusion.md)
+
+Reviewed a suspicious web request and used the HTTP response and reported response size to assess whether file disclosure was supported by the available evidence.
+
+[Read the case](projects/local-file-inclusion.md)
 
 ### Other hands-on training
 
