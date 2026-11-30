@@ -18,10 +18,24 @@ I’m pursuing entry-level roles in security operations and network engineering.
 - **Incident response** — Scope activity, assess severity, document decisions in ServiceNow, and identify the evidence needed for escalation.
 - **Networking** — Configure and troubleshoot simulated Cisco networks using VLANs, STP, OSPF, EIGRP, ACLs, NAT, DHCP, and IPv6.
 
-## Certifications
+## Education and certifications
 
-- **CompTIA** — Security+, CySA+, Network+ · [View credentials on Credly](https://www.credly.com/users/elvisbeeching)
-- **EC-Council** — CEH, CHFI, CSA, CND · [View EC-Council certificates](https://elvis-beeching.elvisbeeching.chatgpt.site/#credentials)
+[View Credly profile](https://www.credly.com/users/elvisbeeching)
+{: .credential-profile }
+
+<div class="credential-badges" role="group" aria-label="Professional certification badges">
+  <a href="https://www.credly.com/badges/1dbef19b-58e5-4d2f-aa87-fb6ac2ecb682/public_url"><img src="assets/badges/security-plus.webp" width="104" height="104" alt="CompTIA Security+ ce Certification badge" loading="lazy"></a>
+  <a href="https://www.credly.com/badges/f8611606-9432-47ca-a0ac-72838c64b9eb/public_url"><img src="assets/badges/cysa-plus.webp" width="104" height="104" alt="CompTIA CySA+ ce Certification badge" loading="lazy"></a>
+  <a href="https://www.credly.com/badges/a8948319-a096-4416-bc75-3df05cc5b305/public_url"><img src="assets/badges/network-plus.webp" width="104" height="104" alt="CompTIA Network+ ce Certification badge" loading="lazy"></a>
+  <a href="https://elvis-beeching.elvisbeeching.chatgpt.site/#credentials"><img src="assets/badges/ceh.webp" width="104" height="104" alt="EC-Council Certified Ethical Hacker badge" loading="lazy"></a>
+  <a href="https://elvis-beeching.elvisbeeching.chatgpt.site/#credentials"><img src="assets/badges/chfi.webp" width="104" height="104" alt="EC-Council Computer Hacking Forensic Investigator badge" loading="lazy"></a>
+  <a href="https://elvis-beeching.elvisbeeching.chatgpt.site/#credentials"><img src="assets/badges/csa.webp" width="104" height="104" alt="EC-Council Certified SOC Analyst badge" loading="lazy"></a>
+  <a href="https://elvis-beeching.elvisbeeching.chatgpt.site/#credentials"><img src="assets/badges/cnd.webp" width="104" height="104" alt="EC-Council Certified Network Defender badge" loading="lazy"></a>
+</div>
+
+**Master of Science in Cybersecurity**<br>
+EC-Council University · [View degree](https://www.parchment.com/lp/award/7e8f78eb-91b7-4e2a-8d57-1b933fb5b6ff)
+{: .credential-degree }
 
 ## Tools and technologies
 

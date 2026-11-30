@@ -94,3 +94,47 @@ body .markdown-body {
     margin: 0 0 1rem;
   }
 }
+
+.markdown-body .credential-badges {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+}
+.markdown-body .credential-badges a {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: 10px;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: #192746;
+}
+.markdown-body .credential-badges a:hover { border-color: var(--link); }
+.markdown-body .credential-badges img {
+  display: block;
+  width: 100%;
+  max-width: 104px;
+  height: auto;
+  border: 0;
+  background: transparent;
+}
+.markdown-body .credential-profile a,
+.markdown-body .credential-degree a {
+  display: inline-block;
+  padding: .2rem .6rem;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.markdown-body .credential-degree {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: #192746;
+}
+@media (max-width: 700px) {
+  .markdown-body .credential-badges { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 400px) {
+  .markdown-body .credential-badges { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
