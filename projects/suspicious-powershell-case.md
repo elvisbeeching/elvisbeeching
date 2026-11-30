@@ -59,17 +59,3 @@ HTTP request log analysis grouped by URL in Azure Monitor · [Microsoft Learn](h
 ![Excel Developer tab and Visual Basic controls](images/excel-macro-interface.webp)
 
 Excel Developer tab and Visual Basic controls · [Microsoft Support](https://support.microsoft.com/en-us/excel/edit-a-macro)
-
-## Training case evidence
-
-![Simulated evidence reconstruction: Alert and process execution](images/powershell-execution-evidence.webp)
-
-Simulated evidence reconstruction: Alert and process execution
-
-![Simulated evidence reconstruction: Network and server correlation](images/powershell-network-evidence.webp)
-
-Simulated evidence reconstruction: Network and server correlation
-
-![Simulated evidence reconstruction: Workbook activity and scope](images/powershell-scope-evidence.webp)
-
-Simulated evidence reconstruction: Workbook activity and scope
