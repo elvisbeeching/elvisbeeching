@@ -10,7 +10,15 @@ The alert describes a potentially unwanted application bundled with a free PDF c
 
 Evidence clarification: The original work note labels 05:31:02 UTC as a download time. This write-up uses the alert narrative: download at 17:41 the previous day, followed by detection and quarantine at 05:31 UTC. The screenshots preserve the original notes. The AV log itself is not included here, so its exact event timestamps have not been independently rechecked.
 
-## Evidence screenshots
+## Product screenshot
+
+This Microsoft Defender example shows where analysts review a resolved endpoint alert and its classification. The original lab quarantine evidence appears below.
+
+![Resolved alert details in Microsoft Defender for Endpoint](images/defender-alert.webp)
+
+[Microsoft Learn](https://learn.microsoft.com/en-us/defender-endpoint/investigate-alerts)
+
+## Training case evidence
 
 ![Training alert CLD-0202: Defender AV detection, reported quarantine, and closed status.](images/pua-alert.png)
 

@@ -41,7 +41,9 @@ These cases come from simulated training environments. Open a case to see the fi
 
 Correlated a payroll phishing click with proxy, Entra ID, and mailbox audit activity. Scoped exposure and escalated the account compromise to Tier 2.
 
-![Simulated payroll phishing alert and URL activity](projects/images/payroll-phishing-alert.webp){: width="420" loading="lazy" }
+![Microsoft Defender for Office 365 email URL view](projects/images/defender-email.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
 
 [Read the case and view supporting screenshots](projects/payroll-phishing-case.md)
 
@@ -49,7 +51,9 @@ Correlated a payroll phishing click with proxy, Entra ID, and mailbox audit acti
 
 Traced Excel launching encoded PowerShell on two Finance workstations, mapped the behavior to T1059.001, and escalated unexplained outbound activity.
 
-![MITRE ATT&CK mapping for the simulated PowerShell case](projects/images/powershell-mitre-mapping.webp){: width="420" loading="lazy" }
+![Microsoft Defender for Endpoint PowerShell process tree](projects/images/defender-powershell.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
 
 [Read the case and view supporting screenshots](projects/suspicious-powershell-case.md)
 
@@ -57,7 +61,9 @@ Traced Excel launching encoded PowerShell on two Finance workstations, mapped th
 
 Correlated firewall and proxy records by connection details and timing. The email appeared later in the timeline, so its connection to the traffic remained unverified.
 
-![LetsDefend proxy log from the simulated phishing case](projects/images/phishing-proxy.png){: width="420" loading="lazy" }
+![LetsDefend Log Search interface](projects/images/letsdefend-log-search.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
 
 [Read the case and view supporting screenshots](projects/phishing-investigation.md)
 
@@ -65,7 +71,9 @@ Correlated firewall and proxy records by connection details and timing. The emai
 
 Reviewed the Defender AV quarantine evidence, assessed the detection as a low-severity true positive, and documented remediation in ServiceNow.
 
-![Defender antivirus quarantine alert from the simulated PUA case](projects/images/pua-alert.png){: width="420" loading="lazy" }
+![Resolved alert details in Microsoft Defender for Endpoint](projects/images/defender-alert.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
 
 [Read the case and view supporting screenshots](projects/pua-investigation.md)
 
@@ -73,7 +81,9 @@ Reviewed the Defender AV quarantine evidence, assessed the detection as a low-se
 
 Compared an Entra ID alert with previous sign-ins from the same IP and device. Assessed the first-time condition as a false positive assuming a UTC rule window, and recommended validating the rule settings.
 
-![Sign-in records from the simulated guest account case](projects/images/guest-signin-evidence.png){: width="420" loading="lazy" }
+![Microsoft Entra ID sign-in details](projects/images/entra-sign-in.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
 
 [Read the case and view supporting screenshots](projects/guest-signin-case.md)
 
@@ -81,7 +91,9 @@ Compared an Entra ID alert with previous sign-ins from the same IP and device. A
 
 Triaged a reported scan affecting 160 internal hosts. Documented missing evidence and requested senior analyst review in ServiceNow.
 
-![Firewall and IDS alert from the simulated port sweep case](projects/images/port-sweep-alert.png){: width="420" loading="lazy" }
+![Microsoft Sentinel incident Logs panel](projects/images/sentinel-logs.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
 
 [Read the case and view supporting screenshots](projects/port-sweep-case.md)
 
@@ -89,7 +101,11 @@ Triaged a reported scan affecting 160 internal hosts. Documented missing evidenc
 
 Reviewed a suspicious web request and used the HTTP response and reported response size to assess whether file disclosure was supported by the available evidence.
 
-[Read the case](projects/local-file-inclusion.md)
+![LetsDefend Log Search interface](projects/images/letsdefend-log-search.webp){: width="420" loading="lazy" }
+
+*Product interface example.*
+
+[Read the case and view the reference screenshot](projects/local-file-inclusion.md)
 
 ### Other hands-on training
 

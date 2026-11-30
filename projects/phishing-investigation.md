@@ -12,7 +12,15 @@ LetsDefend training investigation · October 31, 2026. Screenshots below show si
 
 Skills demonstrated: Focused evidence collection, cross-source log comparison, timeline validation, and precise documentation of what the evidence supports.
 
-## Evidence screenshots
+## Product screenshot
+
+This example shows the Log Search interface used to review proxy and firewall activity. The original lab evidence appears below.
+
+![LetsDefend Log Search interface](images/letsdefend-log-search.webp)
+
+[LetsDefend training walkthrough](https://github.com/9QIX/LetsDefend-SOCAnalystLearningPath/blob/main/I.%20SOC%20Fundamentals/VI.%20Log%20Management.md)
+
+## Training case evidence
 
 ![Email scoping: one matching message; the displayed email date is April 26, 2021, with final action marked Unknown.](images/phishing-email-search.png)
 

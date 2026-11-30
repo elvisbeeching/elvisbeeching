@@ -12,7 +12,15 @@ The supplied CSV records matching baseline sign-ins on September 28 at 18:52 UTC
 
 Download the synthetic sign-in evidence CSV
 
-## Evidence screenshots
+## Product screenshot
+
+This Entra ID example shows the sign-in details view used for identity triage. The original lab sign-in evidence appears below.
+
+![Microsoft Entra ID sign-in details](images/entra-sign-in.webp)
+
+[Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity/monitoring-health/concept-sign-in-log-activity-details)
+
+## Training case evidence
 
 ![Sign-in evidence view used to compare the alerted session and account history.](images/guest-signin-evidence.png)
 
