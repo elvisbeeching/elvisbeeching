@@ -39,13 +39,3 @@ Microsoft Entra ID sign-in authentication details · [Microsoft Learn](https://l
 ![Microsoft Purview Audit search results](images/purview-audit.webp)
 
 Microsoft Purview Audit search results · [Microsoft Learn](https://learn.microsoft.com/en-us/purview/audit-search)
-
-## Training case evidence
-
-![Reconstructed email alert, proxy POST, and URL reputation evidence](images/payroll-phishing-alert.webp)
-
-Simulated evidence reconstruction · Email alert, proxy activity, and URL reputation
-
-![Reconstructed Entra ID sign-in and Purview mailbox audit evidence](images/payroll-phishing-identity.webp)
-
-Simulated evidence reconstruction · Entra ID sign-in and mailbox audit
