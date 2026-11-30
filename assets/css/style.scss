@@ -96,13 +96,18 @@ body .markdown-body {
 }
 
 .markdown-body .credential-badges {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
   gap: 12px;
 }
 .markdown-body .credential-badges a {
+  box-sizing: border-box;
   display: grid;
   place-items: center;
+  flex: 0 0 clamp(76px, 11vw, 112px);
+  min-width: 0;
   aspect-ratio: 1;
   padding: 10px;
   border: 1px solid var(--rule);
@@ -114,7 +119,10 @@ body .markdown-body {
   display: block;
   width: 100%;
   max-width: 104px;
+  aspect-ratio: 1;
   height: auto;
+  object-fit: contain;
+  object-position: center;
   border: 0;
   background: transparent;
 }
@@ -131,10 +139,4 @@ body .markdown-body {
   border: 1px solid var(--rule);
   border-radius: 14px;
   background: #192746;
-}
-@media (max-width: 700px) {
-  .markdown-body .credential-badges { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-@media (max-width: 400px) {
-  .markdown-body .credential-badges { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
