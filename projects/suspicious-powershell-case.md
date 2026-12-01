@@ -24,7 +24,9 @@ I linked an encoded PowerShell launch to its Excel parent process, validated the
 
 ## MITRE ATT&CK mapping
 
-![Execution → Command and Scripting Interpreter → T1059.001 PowerShell. Supported by Sysmon Event ID 1 and PowerShell Event ID 4104.](images/powershell-mitre-mapping.webp)
+![ATT&CK Navigator matrix highlighting T1059.001 PowerShell under Execution](images/powershell-attack-navigator.svg)
+
+Exported from MITRE ATT&CK Navigator for this simulated investigation. [Explore the interactive layer](https://mitre-attack.github.io/attack-navigator/#layerURL=https%3A%2F%2Fraw.githubusercontent.com%2Felvisbeeching%2Felvisbeeching%2Fmain%2Fprojects%2Fimages%2Fpowershell-attack-layer.json).
 
 Execution → Command and Scripting Interpreter → T1059.001 PowerShell. Supported by Sysmon Event ID 1 and PowerShell Event ID 4104. · [MITRE ATT&CK](https://attack.mitre.org/techniques/T1059/001/)
 
