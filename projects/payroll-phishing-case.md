@@ -20,6 +20,12 @@ I correlated an email link click, proxy traffic, Entra ID sign-ins, and mailbox 
 
 - **Disposition.** Escalated to Tier 2 in the exercise. Recommended disabling the account, revoking sessions and tokens, resetting the password, reviewing MFA methods, preserving mailbox audit evidence before removing the rule, and searching for and purging the phishing email.
 
+## MITRE ATT&CK mapping
+
+![ATT&CK Navigator matrix highlighting Spearphishing Link, Cloud Accounts, Email Hiding Rules, and Remote Email Collection](images/payroll-attack-navigator.svg)
+
+Exported from MITRE ATT&CK Navigator for this simulated investigation. [Explore the interactive layer](https://mitre-attack.github.io/attack-navigator/#layerURL=https%3A%2F%2Fraw.githubusercontent.com%2Felvisbeeching%2Felvisbeeching%2Fmain%2Fprojects%2Fimages%2Fpayroll-attack-layer.json).
+
 ## Microsoft product screenshots
 
 Microsoft Learn examples using sample data.
